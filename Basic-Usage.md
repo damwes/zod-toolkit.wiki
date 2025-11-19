@@ -1,3 +1,5 @@
+## How to use
+
 You just need to define a schema and use custom validations. For the purposes of this guide, we'll use a simple object schema:
 
 ```ts
