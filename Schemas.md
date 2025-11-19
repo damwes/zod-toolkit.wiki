@@ -1,5 +1,3 @@
-## Ready-made Schemas
-
 | Schema          | Description                                                                                                               | Default Validation                                                                                                                                                                                                |
 | --------------- | ------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `z.cpf()`       | Validates a Brazilian CPF (Cadastro de Pessoa Física). Checks format and both verification digits.                        | Must match `###.###.###-##` or `###########`.<br>Rejects repeated digits (e.g. `11111111111`) and validates both check digits using CPF’s modulus-11 algorithm.                                                   |
